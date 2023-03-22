@@ -104,3 +104,4 @@ Category: Administration
 | [node-red-contrib-pi-hole-remote](https://flows.nodered.org/node/node-red-contrib-pi-hole-remote) |  Steuern des [pi-hole](https://pi-hole.net) Network-wide Ad-Blocking servers  | ✅ | ✅ | Erlaubt das Ein-/Ausschalten der DNS-Filterung über Node-red mittels secure API-Token |
 | [node-red-node-ui-table](https://flows.nodered.org/node/node-red-node-ui-table) | Beautiful tables | ✅ | ✅ | |
 | [node-red-contrib-modbustcp](https://flows.nodered.org/node/node-red-contrib-modbustcp) | | ✅ | ✅ | |
+| [node-red-contrib-vacation-timer](https://flows.nodered.org/node/node-red-contrib-vacation-timer/) |A node-red node that simulates a house being occupied, by turning something on and off in a natural way. | ✅ | ✅ | |
