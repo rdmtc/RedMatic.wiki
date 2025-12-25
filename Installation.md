@@ -22,6 +22,6 @@ Zur Aktivierung dieser muss in der [ccu-connection node](https://github.com/rdmt
 
 
 # RedMatic Patch auf 7.3.6
-[👉V7.3.6](https://homematic-forum.de/forum/viewtopic.php?f=77&t=86666)
+[👉V7.3.6 für RaspberryMatic/OpenCCU](https://homematic-forum.de/forum/viewtopic.php?f=77&t=86666)
 
 ![alt](https://homematic-forum.de/forum/download/file.php?id=120429)
