@@ -20,6 +20,8 @@ Per Default werden die Schnittstellenprozesse CUxD und hs485d (wired) nicht akti
 Zur Aktivierung dieser muss in der [ccu-connection node](https://github.com/rdmtc/RedMatic/wiki/CCU-Nodes#ccu-connection-node) der entsprechende Haken gesetzt werden, die Änderung gespeichert werden und die Änderung deployed werden.
 
 
+
 # RedMatic Patch auf 7.3.6
 [👉V7.3.6](https://homematic-forum.de/forum/viewtopic.php?f=77&t=86666)
+
 ![alt](https://homematic-forum.de/forum/download/file.php?id=120429)
