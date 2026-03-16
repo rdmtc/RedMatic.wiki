@@ -44,13 +44,13 @@ _⚠️ Backup vorher erstellen!_
 
 * ➡️ 1. [RedMatic v7.2.1](https://github.com/rdmtc/RedMatic/releases/tag/v7.2.1) installieren ([falls noch nicht vorhanden](https://github.com/rdmtc/RedMatic/releases/tag/v7.2.1))
 
-* ➡️ 2. oben aufgelistete nodes checken (falls vorhanden), deinstallieren & RedMatic v7.2.1 neu starten
+* ➡️ 2. [aufgelistete](https://homematic-forum.de/forum/viewtopic.php?f=77&t=86666&p=845376#p845376) nodes checken (falls vorhanden), deinstallieren & RedMatic v7.2.1 neu starten
 
 * ➡️ 3. addon Patch über Zusatzsoftware installieren und WARTEN!....
 
 * ➡️ 4. WARTEN, das kann eine Weile dauern, jeh nach Hardware und vorheriger installierter Pakete aus dem alten RedMatic. Diese werden geprüft & falls installierbar in die node-red Palette übernommen.
 _(Bsp: rpi4 und alle 11 Pakete, dauer 10 Minuten)_
-_Info: wenn die oben aufgelisteten Nodes nicht entfernt wurden, entstehen Fehler im node-red Interface. Also besser vorher auch aus den flows entfernen._
+_Info: wenn die aufgelisteten Nodes nicht entfernt wurden, entstehen Fehler im node-red Interface. Also besser vorher auch aus den flows entfernen._
 
 * ➡️ 5. RedMatic ist gestartet und läuft, herzlichen Glückwunsch🎉 , node-red ist jetzt auf dem neuesten Stand.
 _Im RedMatic Webinterface taucht jetzt kein Pakete Reiter mehr auf. Dafür gibt's jetzt den node-red Updater Reiter._
