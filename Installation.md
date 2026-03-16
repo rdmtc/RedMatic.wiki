@@ -21,7 +21,7 @@ Zur Aktivierung dieser muss in der [ccu-connection node](https://github.com/rdmt
 
 
 
-# RedMatic Patch auf 7.4.0 (nur für OpenCCU)
-[👉V7.4.0 für RaspberryMatic/OpenCCU](https://homematic-forum.de/forum/viewtopic.php?f=77&t=86666)
+# RedMatic Patch auf 7.4.1 (nur für OpenCCU)
+[👉V7.4.1 für RaspberryMatic/OpenCCU](https://homematic-forum.de/forum/viewtopic.php?f=77&t=86666)
 
-![alt](https://homematic-forum.de/forum/download/file.php?id=122079)
+![alt](https://homematic-forum.de/forum/download/file.php?id=122421)
