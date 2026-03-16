@@ -31,7 +31,33 @@ RedMatic Releases kommen manchmal in sehr schneller Folge - aber natürlich muss
 Siehe https://github.com/rdmtc/RedMatic/issues/174
 
 
+***
+
+# Update auf RedMatic Patch 7.4.1 (nur für OpenCCU)
+![alt](https://homematic-forum.de/forum/download/file.php?id=122421)
+
+[👉Patch für OpenCCU](https://homematic-forum.de/forum/viewtopic.php?f=77&t=86666)
+
+## Ablauf:
+_⚠️ Backup vorher erstellen!_
 
 
+* ➡️ 1. [RedMatic v7.2.1](https://github.com/rdmtc/RedMatic/releases/tag/v7.2.1) installieren ([falls noch nicht vorhanden](https://github.com/rdmtc/RedMatic/releases/tag/v7.2.1))
 
+* ➡️ 2. oben aufgelistete nodes checken (falls vorhanden), deinstallieren & RedMatic v7.2.1 neu starten
+
+* ➡️ 3. addon Patch über Zusatzsoftware installieren und WARTEN!....
+
+* ➡️ 4. WARTEN, das kann eine Weile dauern, jeh nach Hardware und vorheriger installierter Pakete aus dem alten RedMatic. Diese werden geprüft & falls installierbar in die node-red Palette übernommen.
+_(Bsp: rpi4 und alle 11 Pakete, dauer 10 Minuten)_
+_Info: wenn die oben aufgelisteten Nodes nicht entfernt wurden, entstehen Fehler im node-red Interface. Also besser vorher auch aus den flows entfernen._
+
+* ➡️ 5. RedMatic ist gestartet und läuft, herzlichen Glückwunsch🎉 , node-red ist jetzt auf dem neuesten Stand.
+_Im RedMatic Webinterface taucht jetzt kein Pakete Reiter mehr auf. Dafür gibt's jetzt den node-red Updater Reiter._
+_Info: Dort wird automatisch geprüft ob es Updates für node-red gibt, falls ja kann easy per Button das Update gestartet werden._
+_Dieser Updater stoppt node-red sichert eure settings, installiert die neuste Version von node-red und stellt diese settings wieder her und startet node-red wieder._
+
+
+<img width="1164" height="1037" alt="redmatic settings 7 4 1" src="https://github.com/user-attachments/assets/2c9070ed-35ee-4a1e-88ef-ec56b0b9547e" />
+<img width="1164" height="351" alt="redmatic updater" src="https://github.com/user-attachments/assets/03412491-a551-42e3-998e-0227c9203b82" />
 
