@@ -34,7 +34,7 @@ Siehe https://github.com/rdmtc/RedMatic/issues/174
 ***
 
 # Update auf RedMatic Patch 7.4.1 (nur für OpenCCU)
-![alt](https://homematic-forum.de/forum/download/file.php?id=122768)
+![alt](https://homematic-forum.de/forum/download/file.php?id=123556)
 
 [👉Patch für OpenCCU](https://homematic-forum.de/forum/viewtopic.php?f=77&t=86666)
 
