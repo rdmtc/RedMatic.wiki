@@ -20,10 +20,10 @@
   * [Flows exportieren](Flow-Export)
   * [Flows importieren](Flow-Import)
 * Spezielle Nodes und Erweiterungen
-  * [node-red-contrib-zigbee](ZigBee) - Einbindung von Zigbee Geräten über USB-Interface (z.B. Xiaomi Aqara, Philips Hue, IKEA Tradfri, Osram/Ledvance Lightify, Müller Licht Tint, ...)
-  * [RedMatic-HomeKit](Homekit) - Anbindung an Apple HomeKit, Steuerung via Siri und Home.app
-  * [RedMatic-WebApp](Webapp)
-  * [Node-RED Dashboard](Dashboard-Screenshots)
+  * [node-red-contrib-zigbee](ZigBee) - ⚠️ deprecated, nicht mehr gepflegt
+  * [RedMatic-HomeKit](Homekit) - Anbindung an Apple HomeKit (ab RedMatic 9 nicht mehr vorinstalliert)
+  * [RedMatic-WebApp](Webapp) - ⚠️ deprecated, ab RedMatic 9 nicht mehr enthalten
+  * [Node-RED Dashboard](Dashboard-Screenshots) - ab RedMatic 9 nicht mehr vorinstalliert, Installation über den Paletten-Manager
   * [node-red-contrib-sun-position](https://github.com/rdmtc/node-red-contrib-sun-position) Zeit- und Sonnenstandabhängige Funktionen, Komfortable Beschattungssteuerung
   * [node-red-contrib-signal-client](node-red-contrib-signal-client)
 
