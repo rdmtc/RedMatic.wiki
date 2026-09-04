@@ -15,6 +15,7 @@ Category: Nutzung
   * [Subflows](#subflows)
 * Sonstiges  
   * [MQTT](#mqtt)
+  * [Eigene Node-RED Einstellungen](#eigene-node-red-einstellungen)
 
 ## Nodes
 
@@ -75,5 +76,16 @@ _Subflows_ werden über das Menü angelegt und stehen nach dem sie _deployed_ wu
 
 Node-RED eignet sich hervorragend zur Ansteuerung von Geräten oder Empfang von (Sensor-)Daten via MQTT.
 
-* [Mosquitto MQTT Broker als CCU3/RaspberryMatic Addon](https://github.com/hobbyquaker/ccu-addon-mosquitto)
+* [Mosquitto MQTT Broker als CCU3/OpenCCU Addon](https://github.com/hobbyquaker/ccu-addon-mosquitto)
 * [MQTT Link Liste](https://github.com/hobbyquaker/awesome-mqtt)
+### Eigene Node-RED Einstellungen
+
+Wer Node-RED-Einstellungen braucht, die die RedMatic-Einstellungsseite nicht anbietet (z.B. `httpStatic`, TLS/`https`, `functionGlobalContext`), legt die Datei `/usr/local/addons/redmatic/etc/settings-user.js` an. Sie wird als letztes in die Node-RED-Einstellungen gemischt und bleibt bei RedMatic-Updates erhalten:
+
+```javascript
+module.exports = {
+    httpStatic: '/usr/local/addons/redmatic/var/static'
+};
+```
+
+Zusätzliche CA-Zertifikate (z.B. für einen eigenen MQTT-Broker oder Reverse-Proxy) können als PEM-Datei in `/usr/local/addons/redmatic/etc/extra-ca-certs.pem` abgelegt werden; sie werden beim Start automatisch berücksichtigt. Nach Änderungen Node-RED neu starten.

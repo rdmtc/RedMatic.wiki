@@ -3,6 +3,7 @@
 * Administration
   * [Installation](Installation)
   * [Update](Update)
+  * [Migration auf RedMatic 9](RedMatic-9-Migration) - was sich gegenüber 7.x/8.x ändert
   * [Backup](Backup)
   * [Firewall](Firewall)
   * [Context Storage Konfigurieren](Context-Storage)
@@ -20,8 +21,8 @@
   * [Flows exportieren](Flow-Export)
   * [Flows importieren](Flow-Import)
 * Spezielle Nodes und Erweiterungen
-  * [node-red-contrib-zigbee](ZigBee) - ⚠️ deprecated, nicht mehr gepflegt
-  * [RedMatic-HomeKit](Homekit) - Anbindung an Apple HomeKit (ab RedMatic 9 nicht mehr vorinstalliert)
+  * [node-red-contrib-zigbee](ZigBee) - ⚠️ deprecated, nicht mehr gepflegt, auf RedMatic 9 nicht installierbar (Alternative: zigbee2mqtt auf einem separaten Rechner)
+  * [RedMatic-HomeKit](Homekit) - Anbindung an Apple HomeKit (ab RedMatic 9 nicht mehr vorinstalliert, Installation über den Paletten-Manager)
   * [RedMatic-WebApp](Webapp) - ⚠️ deprecated, ab RedMatic 9 nicht mehr enthalten
   * [Node-RED Dashboard](Dashboard-Screenshots) - ab RedMatic 9 nicht mehr vorinstalliert, Installation über den Paletten-Manager
   * [node-red-contrib-sun-position](https://github.com/rdmtc/node-red-contrib-sun-position) Zeit- und Sonnenstandabhängige Funktionen, Komfortable Beschattungssteuerung

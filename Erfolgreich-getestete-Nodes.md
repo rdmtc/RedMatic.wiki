@@ -5,6 +5,8 @@ Category: Administration
 
 ### Bitte diese Liste ergänzen!
 
+**Hinweis zu RedMatic 9:** Diese Liste stammt größtenteils aus der Zeit von RedMatic 7 (Node.js 14, Node-RED 1). Ab RedMatic 9 (Node.js 24, Node-RED 5) lassen sich Nodes mit Binärmodulen grundsätzlich nicht mehr installieren (siehe [Nodes mit Binärmodulen](Node-Installation#nodes-mit-binärmodulen)), das betrifft z.B. Nodes für Bluetooth, GPIO oder serielle Schnittstellen. Bitte bei Gelegenheit die Einträge mit RedMatic 9 nachtesten und die Version vermerken.
+
 | Name/Link | Beschreibung | Lässt sich installieren | Erfolgreich getestet | Anmerkungen |
 | --------- | ------------ | ----------------------- | -------------------- | ----------- |
 | [node-red-contrib-aedes](https://flows.nodered.org/node/node-red-contrib-aedes)|  MQTT server (broker) z. B. für Shelly devices| ✅| ✅ | | 

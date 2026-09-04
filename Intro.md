@@ -20,7 +20,7 @@ Nicht zuletzt kann _RedMatic_ auch als stabile und mit wesentlich mehr Möglichk
 
 ## Voraussetzungen
 
-_RedMatic_ ist geeignet für die **CCU3** (und piVCCU3) sowie für **OpenCCU** auf den Architekturen armv7l (z.B. Raspberry Pi 2), aarch64 (z.B. Raspberry Pi 3/4) und x86_64 (z.B. _ova_, _intelnuc_, Container).
+_RedMatic_ ist geeignet für die **CCU3** (und piVCCU3) mit Firmware ab 3.61.5 sowie für aktuelles **OpenCCU** auf den Architekturen armv7l (z.B. Raspberry Pi 2), aarch64 (z.B. Raspberry Pi 3/4/5) und x86_64 (z.B. _ova_, _intelnuc_, Container).
 
 Auf der CCU1, CCU2 und auf armv6l-Systemen (Raspberry Pi 1/Zero) kann _RedMatic_ nicht verwendet werden.
 

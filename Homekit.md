@@ -23,8 +23,11 @@ Bitte einen [Issue anlegen](https://github.com/hobbyquaker/RedMatic-HomeKit/issu
 
 ## Installation
 
-Im RedMatic UI (Erreichbar im CCU WebUI unter Einstellungen->Systemsteuerung) im Tab "Pakete" bei RedMatic-HomeKit auf den Install Button klicken, danach Node-RED neustarten.
-![](images/homekit/homekit-install.png) 
+Ab RedMatic 9 ist RedMatic-HomeKit nicht mehr vorinstalliert. Installation über den Node-RED Paletten-Manager: Menü → _Palette verwalten_ → _Installieren_ → nach `redmatic-homekit` suchen → _Installieren_ (siehe [Zusätzliche Nodes installieren](Node-Installation)). Es werden keine nativen Module benötigt.
+
+Die für RedMatic 9 / Node-RED 5 überarbeitete Version **4.0.0** von RedMatic-HomeKit ist in Entwicklung; den aktuellen Stand, Änderungen und die Einrichtung in Kürze beschreibt die [README des Projekts](https://github.com/rdmtc/RedMatic-HomeKit#readme). Die folgende Anleitung mit Screenshots stammt aus der Zeit von RedMatic 7, die Bedienung ist im Wesentlichen gleich geblieben.
+
+Bei einem Update von RedMatic 7.x/8.x bleibt ein bereits installiertes RedMatic-HomeKit erhalten und kann über den Paletten-Manager aktualisiert werden.
 
 
 ## Einrichtung

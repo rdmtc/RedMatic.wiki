@@ -5,7 +5,9 @@ Category: Administration
 
 # Zusätzliche Node-RED Nodes installieren
 
-Node-RED kann durch zusätzliche _Nodes_ erweitert werden, eine große und aktive Community hat Stand Heute bereits weit über 1000 Nodes entwickelt die unterschiedlichste Anwendungsfälle abdecken und diverse Services und Systeme an Node-RED anbinden.
+Node-RED kann durch zusätzliche _Nodes_ erweitert werden, eine große und aktive Community hat weit über 1000 Nodes entwickelt die unterschiedlichste Anwendungsfälle abdecken und diverse Services und Systeme an Node-RED anbinden.
+
+Ab RedMatic 9 ist nur noch [node-red-contrib-ccu](https://github.com/rdmtc/node-red-contrib-ccu) vorinstalliert — alles andere (Dashboard, HomeKit, E-Mail, …) wird bei Bedarf wie hier beschrieben installiert.
 
 * [Verzeichnis aller verfügbarer Nodes auf nodered.org](https://flows.nodered.org/?type=node&num_pages=1)
 * [Erfolgreich auf RedMatic getestete Nodes (bitte ergänzen!)](Erfolgreich-getestete-Nodes)
@@ -13,55 +15,44 @@ Node-RED kann durch zusätzliche _Nodes_ erweitert werden, eine große und aktiv
 ## Hinweise
 
 * Zur Sicherheit vor dem Installieren zusätzlicher Nodes ein **CCU Backup anlegen!**
-* Fehlerhafte Nodes können im schlimmsten Fall zum Node-RED Absturz direkt beim Start führen, falls dieses Problem auftritt kann man diese im [Safe Mode](safe-mode) wieder entfernen.
-* Falls der Safe mode nicht die erwarteten Ergebnisse liefert und die Node eine Standard Node ist, die über die Palette installiert wurde, kann man versuchen diese Node per Hand zu entfernen. Dazu zuerst einen **CCU Backup** machen! und sich dann bewusst sein, dass es sich hier um einen kritischen Eingriff in das CCU System handelt.
-  * ssh einzuloggen unter root und dann source nutzen, um die richtige npm Umgebung zu erhalten (es gibt mindestens 2: eine auf der CCU, die veraltet ist und die von Redmatic, die auf dem aktuellen Stand ist (heute ist 2020-10-24)
-  * `source /usr/local/addons/redmatic/home/.profile`
-  * `cd /usr/local/addons/redmatic/var`
-  * `npm uninstall --no-package-lock --global-style --save-prefix="~" --production <paket-name>`
+* Die Installation braucht eine Internetverbindung der CCU (npm lädt die Pakete von registry.npmjs.org).
+* Fehlerhafte Nodes können im schlimmsten Fall zum Node-RED Absturz direkt beim Start führen, falls dieses Problem auftritt kann man diese im [Safe Mode](Safe-Mode) wieder entfernen.
+* Falls der Safe Mode nicht die erwarteten Ergebnisse liefert, kann man einen Node auch per Hand entfernen (siehe unten, Kommandozeile). Vorher ein **CCU Backup** machen!
 
-## Installation via Node-RED Palette Manager
+## Installation via Node-RED Paletten-Manager
+
+Menü (oben rechts) → _Palette verwalten_ → Reiter _Installieren_ → Node suchen → _Installieren_.
 
 ![](images/node-install-1.png)
 
 ![](images/node-install-2.png)
 
+Über den Reiter _Nodes_ des Paletten-Managers lassen sich installierte Nodes auch aktualisieren oder wieder entfernen. Das gilt nach einem Update von RedMatic 7.x/8.x auch für die früher mitgelieferten Nodes (Dashboard, HomeKit, …), siehe [Migration auf RedMatic 9](RedMatic-9-Migration).
+
 ## Installation via npm auf der Kommandozeile
+
+RedMatic bringt npm mit. Nach dem Einloggen per ssh:
 
 ```
 source /usr/local/addons/redmatic/home/.profile
 cd /usr/local/addons/redmatic/var
-npm install --save --no-package-lock --global-style --save-prefix="~" --production <paket-name>
+npm install <paket-name>
 ```
+
+Entfernen entsprechend mit `npm uninstall <paket-name>`. Die für die CCU passenden npm-Einstellungen (keine `package-lock.json`, Abhängigkeiten pro Node gebündelt) sind in `/usr/local/addons/redmatic/etc/npmrc` hinterlegt und werden automatisch verwendet. Nach Änderungen an der Kommandozeile Node-RED neu starten.
 
 ## Nodes mit Binärmodulen
 
-Nicht alle Nodes lassen sich über den Palette Manager bzw. per npm installieren. Es gibt Nodes die bei der Installation Binärmodule compilieren müssen, dies ist auf der CCU bzw. RaspberryMatic nicht praktikabel machbar (Buildroot ist nicht dafür vorgesehen die dafür notwendigen Tools wie z.B. gcc zu installieren). Dies betrifft u.A. Nodes die Zugriff auf Hardware (z.B. Bluetooth) benötigen. 
+Nicht alle Nodes lassen sich auf der CCU installieren. Es gibt Nodes, die bei der Installation Binärmodule (native Module, z.B. `serialport`, `sqlite3`, Bluetooth-Bibliotheken) compilieren müssen. Auf der CCU bzw. OpenCCU gibt es dafür keine Compiler-Toolchain, und RedMatic liefert seit Version 9 keine vorkompilierten Binaries mehr mit. **Das ist eine bekannte und akzeptierte Einschränkung.** Betroffen sind u.a. Nodes die direkt auf Hardware zugreifen (serielle Schnittstellen, Bluetooth, GPIO).
 
-Erkennbar ist das daran wenn bei einem Installationsversuch im Log folgende Fehlermeldungen erscheinen:
+Erkennbar ist das daran, wenn bei einem Installationsversuch im Log Fehlermeldungen wie diese erscheinen:
 
 ```
-gyp ERR! configure error
-gyp ERR! stack Error: Can't find Python executable "python", you can set the PYTHON env variable.
-gyp ERR! stack at PythonFinder.failNoPython 
+npm error gyp ERR! build error
+npm error gyp ERR! stack Error: not found: make
 ```
 
-Um dieses Problem zu lösen bringt RedMatic noch eine weitere eigene Paketverwaltung mit (im RedMatic UI, Tab "Packages"). Falls der Wunsch besteht bestimmte Nodes mit Binärmodulen zu nutzen die in der RedMatic Paketverwaltung noch nicht vorhanden sind bitte einen [Issue](https://github.com/rdmtc/RedMatic/issues) anlegen.
-
-### Installation via RedMatic Package Manager
-
-1.  RedMatic UI aufrufen: 
-![image](https://user-images.githubusercontent.com/12692680/54923090-ce8a9780-4f09-11e9-8219-86ce56e4f716.png)
-
-2. Menüpunkt "Packages" aufrufen:
-![image](https://user-images.githubusercontent.com/12692680/54923099-d1858800-4f09-11e9-8ce0-2402a2bced6f.png)
-
-3. Pakete installieren / deinstallieren:
-![image](https://user-images.githubusercontent.com/12692680/54923104-d5b1a580-4f09-11e9-8668-22509a30ec3a.png)
-
-
-
-
+Auswege: Häufig gibt es zum gleichen Zweck einen rein in JavaScript implementierten Node, oder die Hardware wird an einem anderen Rechner betrieben und per MQTT angebunden (z.B. [zigbee2mqtt](https://www.zigbee2mqtt.io/) auf einem separaten Rechner statt eines ZigBee-Sticks an der CCU). Auch Node-RED selbst lässt sich auf einem separaten System betreiben und über node-red-contrib-ccu mit der CCU verbinden.
 
 ## Kommentar: Wie kann ich die Qualität von Node-RED Nodes beurteilen?
 

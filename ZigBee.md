@@ -1,7 +1,11 @@
-# Installation
-Im RedMatic UI (Erreichbar im CCU WebUI unter Einstellungen->Systemsteuerung) im Tab "Pakete" bei node-red-contrib-zigbee auf den Install Button klicken, danach Node-RED neustarten.
+> **⚠️ node-red-contrib-zigbee wird nicht mehr gepflegt** (Repository archiviert, letzte Version 0.21.0 von 2022) und lässt sich auf RedMatic 9 **nicht installieren**: es benötigt native Module (serialport) für den ZigBee-Stick, siehe [Nodes mit Binärmodulen](Node-Installation#nodes-mit-binärmodulen).
+>
+> Empfehlung: [zigbee2mqtt](https://www.zigbee2mqtt.io/) **auf einem separaten Rechner** (nicht auf der CCU) betreiben und die Geräte über die MQTT Nodes in Node-RED anbinden. Für deCONZ/ConBee gibt es [node-red-contrib-deconz](https://flows.nodered.org/node/node-red-contrib-deconz), das ebenfalls einen separaten deCONZ-Rechner voraussetzt.
+>
+> Die folgende Anleitung bleibt nur noch als Referenz für bestehende Installationen aus RedMatic 7.x stehen.
 
-![Install Packages](/wiki/images/zigbee/InstallPackage.png)
+# Installation
+Nicht mehr möglich (siehe oben). In RedMatic 7.x erfolgte die Installation über den inzwischen entfallenen RedMatic-Paketmanager.
 
 # Einrichtung
 ## Controller

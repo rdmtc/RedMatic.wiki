@@ -11,7 +11,7 @@ Treten Fehler in Programmen oder der Logik der CCU auf werden diese in `/var/log
 * die letzten 20 Fehler ebenfalls in einem Log-Fenster im Dashboard anzuzeigen
 * nach Erreichen einer Warngrenze eine Email mit den letzten Fehlern zu versenden
 
-Neben den standardmäßig vorhandenen Nodes verwendet dieser Flow zusätzlich [node-red-contrib-counter](https://www.npmjs.com/package/node-red-contrib-counter). Diese kann wie [hier beschrieben](https://github.com/hobbyquaker/RedMatic/wiki/Node-Installation) installiert werden.
+Neben den standardmäßig vorhandenen Nodes verwendet dieser Flow zusätzlich [node-red-contrib-counter](https://www.npmjs.com/package/node-red-contrib-counter), [node-red-node-tail](https://flows.nodered.org/node/node-red-node-tail), [node-red-node-email](https://flows.nodered.org/node/node-red-node-email) und das [Node-RED Dashboard](Dashboard-Screenshots). Ab RedMatic 9 sind diese nicht mehr vorinstalliert und werden wie [hier beschrieben](Node-Installation) installiert.
 
 ## Flow und Dashboard
 ![](images/errorlog/flow.png)

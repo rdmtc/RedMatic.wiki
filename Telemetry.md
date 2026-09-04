@@ -3,7 +3,7 @@
 ## Warum?
 
 * Neugier. Ich möchte wissen wieviele Nutzer RedMatic hat und im zeitlichen Verlauf dazugewinnt.
-* Bessere Priorisierung der Weiterentwicklung durch Kenntnis welche CCU/RaspberryMatic Versionen und welche Nodes von wie vielen Usern eingesetzt werden und wie lange es nach einem Release dauert bis Updates von den Nutzern installiert werden.
+* Bessere Priorisierung der Weiterentwicklung durch Kenntnis welche CCU/OpenCCU Versionen und welche Nodes von wie vielen Usern eingesetzt werden und wie lange es nach einem Release dauert bis Updates von den Nutzern installiert werden.
 
 ## Welche Daten werden übertragen und gespeichert?
 
@@ -11,9 +11,9 @@
 * Zeitpunkt der Installation
 * Zeitpunkt des letzten Updates
 * RedMatic Version
-* CCU bzw. RaspberryMatic Version
-* CCU Plattform (ein Bezeichner der genutzten Hardware, z.B. `rpi3`, `tinkerboard`, ...)
-* Eine Liste der installierte Nodes
+* CCU bzw. OpenCCU Version
+* CCU Plattform (ein Bezeichner der genutzten Hardware, z.B. `rpi4`, `ova`, ...)
+* Eine Liste der installierten Nodes
 * Das Land
 
 ## Welche Daten werden _nicht_ übertragen und/oder gespeichert?
