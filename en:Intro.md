@@ -65,6 +65,8 @@ _RedMatic_ is suitable for the **CCU3** (and piVCCU3) with firmware 3.61.5 or ne
 
 On the CCU1, CCU2 and on armv6l systems (Raspberry Pi 1/Zero) _RedMatic_ can not be used.
 
+For **Matter** ([RedMatic-Matter](https://github.com/rdmtc/RedMatic-Matter)) IPv6 must be enabled on the LAN (a link-local address is enough; RedMatic creates it on the CCU3 at start if it is missing), and the Matter controller (Apple TV/HomePod, Echo, Nest Hub, Home Assistant) must be on the same network segment as the CCU.
+
 A modern browser is required to use the web interfaces, Internet Explorer is not supported.
 
 
