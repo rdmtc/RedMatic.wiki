@@ -82,6 +82,12 @@
   * [Anrufsperre über Fritzbox für eingehende Anrufe](https://github.com/rdmtc/RedMatic/wiki/Anrufsperre-%C3%BCber-Fritzbox)
   * [AIO NEO Popup Subflow (öffnen von AIO-NEO Popups auf Tablet oder Smartphone)](https://github.com/Matten-Matten/AIO-NEO-Pop-up-Subflow)
 
+* Verwandte Projekte
+  * [RedMatic-HomeKit](https://github.com/rdmtc/RedMatic-HomeKit) - Homematic-Geräte in Apple HomeKit
+  * [RedMatic-Matter](https://github.com/rdmtc/RedMatic-Matter) - Homematic-Geräte als Matter-Bridge (in Vorbereitung)
+  * [feezal](https://github.com/feezal/feezal) - Dashboards und Apps für MQTT visuell bauen
+  * [she](https://github.com/hobbyquaker/she) - Smart Home Engine: Automationen als JavaScript-Scripte mit MQTT und Matter
+
 * Sonstiges
   * [Berichterstattung, Blogbeiträge, Videos über RedMatic](Berichterstattung)
   * [Node-RED Link Sammlung](Links)
