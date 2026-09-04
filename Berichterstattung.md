@@ -1,9 +1,6 @@
 📺 Video · 📖 Artikel/Blog · 📘 Print · 💶 kostenpflichtig · ⚠️ nicht mehr erreichbar (Link zur archivierten Kopie im Internet Archive)
 
-* ` 5. 2.2023` 📖 [CoHoB](https://cohob.de/blog/ha-migration-von-redmatic-zu-homeassistant-teil-ii/) Migration von RedMatic zu Home Assistant, Teil 2
-* ` 6.11.2022` 📖 [CoHoB](https://cohob.de/blog/ha-migration-von-redmatic-zu-homeassistant-teil-1/) Migration von RedMatic zu Home Assistant, Teil 1
 * `23.10.2022` 📖 [CoHoB](https://cohob.de/blog/redmatic-auf-der-raspberrymatic-installieren/) RedMatic auf der RaspberryMatic installieren
-* `15.10.2022` 📖 [andreas-edler.de](https://www.andreas-edler.de/blog/2022/10/redmatic-auf-homematic-ccu3-zu-ende/) Redmatic auf Homematic CCU3 – zu Ende (kritischer Erfahrungsbericht zum veralteten Node-RED-Stand, [Fortsetzung](https://www.andreas-edler.de/blog/2022/10/node-red-laeuft-wieder-nun-auf-dem-raspberry-pi/): Umzug auf einen Raspberry Pi)
 * ` 4. 3.2022` 📖 [CoHoB](https://cohob.de/blog/redmatic-zigbee-installieren/) RedMatic: Zigbee-Paket installieren
 * `12. 2.2022` 📖 [CoHoB](https://cohob.de/blog/redmatic-subflow-fuer-die-soundausgabe-auf-dem-kombisignalgeber-hmip-mp3p/) Subflow für die Soundausgabe auf dem Kombisignalgeber HmIP-MP3P
 * ` 8.12.2021` 📖 [CoHoB](https://cohob.de/blog/redmatic-automatisches-badlicht-mit-bewegungsmelder/) Automatisches Badlicht mit Bewegungsmelder
