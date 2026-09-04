@@ -44,7 +44,8 @@ author that understand RedMatic's discovery data out of the box:
 * [she](https://github.com/hobbyquaker/she) - smart home engine: automations as plain
   JavaScript scripts with MQTT, a built-in Matter controller, scheduler and a web IDE
   with AI assistant. For those who prefer writing logic in code rather than flows, or
-  need a central engine for several CCUs.
+  are looking for a central engine beyond the usual suspects (e.g. Home Assistant or
+  ioBroker) 😉
 
 ## Automating with Node-RED
 

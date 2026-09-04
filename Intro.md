@@ -44,7 +44,8 @@ RedMatic-Autors, die die Discovery-Daten von RedMatic direkt verstehen:
 * [she](https://github.com/hobbyquaker/she) - Smart Home Engine: Automationen als
   einfache JavaScript-Scripte mit MQTT, integriertem Matter-Controller, Scheduler und
   Web-IDE mit KI-Assistent. Für alle, die Logik lieber in Code als in Flows schreiben
-  oder eine zentrale Engine für mehrere CCUs brauchen.
+  oder eine zentrale Engine abseits der üblichen Verdächtigen (z.B. Home Assistant oder 
+  ioBroker) suchen 😉
 
 ## Automatisieren mit Node-RED
 
