@@ -84,7 +84,7 @@
 
 * Verwandte Projekte
   * [RedMatic-HomeKit](https://github.com/rdmtc/RedMatic-HomeKit) - Homematic-Geräte in Apple HomeKit
-  * [RedMatic-Matter](https://github.com/rdmtc/RedMatic-Matter) - Homematic-Geräte als Matter-Bridge (in Vorbereitung)
+  * [RedMatic-Matter](https://github.com/rdmtc/RedMatic-Matter) - Homematic-Geräte als Matter-Bridge
   * [feezal](https://github.com/feezal/feezal) - Dashboards und Apps für MQTT visuell bauen
   * [she](https://github.com/hobbyquaker/she) - Smart Home Engine: Automationen als JavaScript-Scripte mit MQTT und Matter
 

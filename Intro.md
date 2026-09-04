@@ -16,10 +16,10 @@ direkt auf der CCU, ohne zusätzlichen Server:
   Node ergänzt ccu-mqtt um MQTT Auto-Discovery: ausgewählte Geräte erscheinen
   automatisch als Entitäten in Home Assistant. _(in Vorbereitung, node-red-contrib-ccu 4.2.0)_
 * **Matter** - [RedMatic-Matter](https://github.com/rdmtc/RedMatic-Matter) stellt Homematic-Geräte
-  als Matter-Bridge bereit, nutzbar mit Apple Home, Amazon Alexa, Google Home und
-  Home Assistant. _(in Vorbereitung, Release in Kürze)_
+  als Matter-Bridge bereit, nutzbar u.a. mit Apple Home, Amazon Alexa und Google Home. 
 * **HomeKit** - [RedMatic-HomeKit](https://github.com/rdmtc/RedMatic-HomeKit) stellt Homematic-Geräte
-  als HomeKit-Zubehör bereit.
+  als HomeKit-Zubehör bereit. (Mögliche Ergänzung zu Matter für Apple Nutzer um den fehlenden 
+  Matter-Support für bestimmte Geräte wie z.B. Garagentore oder Bewässerungssysteme zu umschiffen)
 
 Alle Anbindungen laufen über eine einzige `ccu-connection`, die auf der CCU ausgewählte
 Geräte per Häkchen freigibt (opt-in). Matter und HomeKit werden über den Node-RED
