@@ -10,6 +10,7 @@
   * [Passwort Schutz für Node-RED einrichten](Passwort)
   * [Sicherheits-Hinweise](Sicherheit)
   * [Zusätzliche Nodes installieren](Node-Installation)
+  * [Nodes mit Binärmodulen selbst bauen](Binärmodule-selbst-bauen)
   * [Erfolgreich mit RedMatic getestete Nodes](Erfolgreich-getestete-Nodes) - bitte diese Liste ergänzen!
   * [Log-Level erhöhen für Fehleranalyse](Loglevel)
   * [Safe Mode](Safe-Mode)

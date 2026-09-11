@@ -5,7 +5,7 @@ Category: Administration
 
 ### Bitte diese Liste ergänzen!
 
-**Hinweis zu RedMatic 9:** Diese Liste stammt größtenteils aus der Zeit von RedMatic 7 (Node.js 14, Node-RED 1). Ab RedMatic 9 (Node.js 24, Node-RED 5) lassen sich Nodes mit Binärmodulen grundsätzlich nicht mehr installieren (siehe [Nodes mit Binärmodulen](Node-Installation#nodes-mit-binärmodulen)), das betrifft z.B. Nodes für Bluetooth, GPIO oder serielle Schnittstellen. Bitte bei Gelegenheit die Einträge mit RedMatic 9 nachtesten und die Version vermerken.
+**Hinweis zu RedMatic 9:** Diese Liste stammt größtenteils aus der Zeit von RedMatic 7 (Node.js 14, Node-RED 1). Ab RedMatic 9 (Node.js 24, Node-RED 5) lassen sich Nodes mit Binärmodulen nur installieren, wenn sie fertige Binaries für die Plattform mitbringen – auf OpenCCU mit aarch64 oder x86_64 klappt das oft, auf der CCU3 meist nicht (siehe [Nodes mit Binärmodulen](Node-Installation#nodes-mit-binärmodulen) und [selbst bauen](Binärmodule-selbst-bauen)). Das betrifft z.B. Nodes für Bluetooth, GPIO oder serielle Schnittstellen. Bitte bei Gelegenheit die Einträge mit RedMatic 9 nachtesten und die Version vermerken.
 
 | Name/Link | Beschreibung | Lässt sich installieren | Erfolgreich getestet | Anmerkungen |
 | --------- | ------------ | ----------------------- | -------------------- | ----------- |

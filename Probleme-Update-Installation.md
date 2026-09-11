@@ -6,7 +6,7 @@ Falls Probleme beim Update/Installation auftreten, bitte folgendes prüfen/beach
 
 - Prüfen, ob die Firmware-Voraussetzung erfüllt ist (CCU3 ab 3.61.5 oder aktuelles OpenCCU)
 
-- Prüfen, ob ein Node über die Palette installiert wurde, der Binärmodule benötigt. Das funktioniert nicht, siehe [Nodes mit Binärmodulen](Node-Installation#nodes-mit-binärmodulen)
+- Prüfen, ob ein Node über die Palette installiert wurde, der Binärmodule benötigt. Auf der CCU3 funktioniert das meist nicht, siehe [Nodes mit Binärmodulen](Node-Installation#nodes-mit-binärmodulen)
 
 - Erreichbarkeit prüfen: `http://<ccu-address>/addons/red/` — direkt nach einem Neustart wartet RedMatic 30 Sekunden bevor Node-RED gestartet wird; solange erscheint eine Fehlerseite
 

@@ -43,16 +43,22 @@ Entfernen entsprechend mit `npm uninstall <paket-name>`. Die für die CCU passen
 
 ## Nodes mit Binärmodulen
 
-Nicht alle Nodes lassen sich auf der CCU installieren. Es gibt Nodes, die bei der Installation Binärmodule (native Module, z.B. `serialport`, `sqlite3`, Bluetooth-Bibliotheken) compilieren müssen. Auf der CCU bzw. OpenCCU gibt es dafür keine Compiler-Toolchain, und RedMatic liefert seit Version 9 keine vorkompilierten Binaries mehr mit. **Das ist eine bekannte und akzeptierte Einschränkung.** Betroffen sind u.a. Nodes die direkt auf Hardware zugreifen (serielle Schnittstellen, Bluetooth, GPIO).
+Manche Nodes brauchen Binärmodule (native Module, z.B. `serialport`, `sqlite3`, Bluetooth-Bibliotheken). RedMatic liefert seit Version 9 keine vorkompilierten Binärmodule mehr mit, und auf der CCU bzw. OpenCCU gibt es keine Compiler-Toolchain. **Das ist eine bekannte und akzeptierte Einschränkung.** Betroffen sind u.a. Nodes die direkt auf Hardware zugreifen (serielle Schnittstellen, Bluetooth, GPIO).
 
-Erkennbar ist das daran, wenn bei einem Installationsversuch im Log Fehlermeldungen wie diese erscheinen:
+Viele dieser Module bringen aber selbst fertige Binaries für gängige Plattformen mit. Auf **OpenCCU mit aarch64 oder x86_64** klappt die Installation deshalb oft trotzdem, `node-red-node-serialport` lässt sich dort z.B. normal über den Paletten-Manager installieren. Auf der **CCU3** passen diese fertigen Binaries meist nicht.
+
+Schlägt die Installation fehl, stehen im Log Meldungen wie diese:
 
 ```
 npm error gyp ERR! build error
 npm error gyp ERR! stack Error: not found: make
 ```
 
-Auswege: Häufig gibt es zum gleichen Zweck einen rein in JavaScript implementierten Node, oder die Hardware wird an einem anderen Rechner betrieben und per MQTT angebunden (z.B. [zigbee2mqtt](https://www.zigbee2mqtt.io/) auf einem separaten Rechner statt eines ZigBee-Sticks an der CCU). Auch Node-RED selbst lässt sich auf einem separaten System betreiben und über node-red-contrib-ccu mit der CCU verbinden.
+Auswege:
+
+* Das Modul auf einem PC selbst bauen und auf die CCU kopieren: [Nodes mit Binärmodulen selbst bauen](Binärmodule-selbst-bauen).
+* Häufig gibt es zum gleichen Zweck einen rein in JavaScript implementierten Node, oder die Hardware wird an einem anderen Rechner betrieben und per MQTT angebunden (z.B. [zigbee2mqtt](https://www.zigbee2mqtt.io/) auf einem separaten Rechner statt eines ZigBee-Sticks an der CCU).
+* Node-RED selbst lässt sich auf einem separaten System betreiben und über node-red-contrib-ccu mit der CCU verbinden.
 
 ## Kommentar: Wie kann ich die Qualität von Node-RED Nodes beurteilen?
 
